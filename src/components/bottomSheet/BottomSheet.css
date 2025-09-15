@@ -42,9 +42,6 @@
     width: 28;
   }
 
-  .bottomsheet-content { 
-  }
- 
   @keyframes slideUp {
     from {
       transform: translateY(100%);
