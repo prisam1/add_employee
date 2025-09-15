@@ -1,0 +1,43 @@
+  
+  .employee-form {
+    margin-top: 20px;
+  }
+  
+  .form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 26px;
+    gap: 36px;
+  }
+
+  .form-row-pan{
+    display: flex;
+    align-items: center;
+    margin-bottom: 26px;
+    gap: 56px;
+  }
+
+  .pan{
+   flex:0.67; 
+  }
+  
+  label { 
+    font-size: 14px;
+    font-weight: 500;
+    color: #0A3A50;
+  }
+  
+  input {
+    flex: 1;
+    /* padding: 6px 10px; */
+    border: 1px solid #0A3A50;
+    border-radius: 5px;
+    height:30px;
+  }
+  
+  .documents-label span {
+    font-weight: bold;
+    color: red;
+    font-size: 14px;
+  }
+  

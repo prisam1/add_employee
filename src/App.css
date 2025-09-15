@@ -1,0 +1,48 @@
+.App {
+  text-align: center;
+}
+ 
+.sidebar {
+  width: 84px;
+  background-color: #0A3A50; 
+  height: 100vh;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+}
+ 
+.main-content {
+  flex: 1; 
+}
+
+.main-container{
+  display: flex;
+  flex-direction: column; 
+}
+
+.radio-container{
+  cursor: pointer;
+}
+
+.radio-button {
+border-color: #0A3A50; 
+cursor: pointer;  
+background: white;
+width: 18px;
+height: 18px;
+border: 4px solid #0A3A50;
+}
+  
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+  }
+}
+
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

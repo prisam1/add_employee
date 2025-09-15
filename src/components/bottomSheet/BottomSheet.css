@@ -1,0 +1,57 @@
+.bottom-sheet-overlay {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100vw; 
+  height: 100vh; 
+  background-color: #0a3a50;  
+  z-index: 10;     
+}
+
+.bottom-sheet {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border-radius: 15px 15px 0 0;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+  max-height: 90vh; 
+  animation: slideUp 0.3s ease;
+}
+  
+  .bottom-sheet-content {
+    overflow-y: auto;
+    flex: 1;
+  }  
+  
+   .close-btn {
+    position: absolute;
+    top: -30px;
+    right: 3px;  
+    font-size: 18px;
+    cursor: pointer;
+    color:#F24822;
+    border-color: #0A3A50;
+    border-width: 0.5px;
+    border-radius: 5px;
+    border: none;
+    background-color: #FFFFFF;
+    height:28;
+    width: 28;
+  }
+
+  .bottomsheet-content { 
+  }
+ 
+  @keyframes slideUp {
+    from {
+      transform: translateY(100%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+   
+ 

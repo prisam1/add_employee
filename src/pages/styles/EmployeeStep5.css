@@ -1,0 +1,16 @@
+.radio-container {
+    display: flex;
+    align-items: center;
+    gap:0px
+
+}
+
+.status-row { 
+        display: flex;
+        align-items: center;
+        margin-bottom: 25px;
+        gap: 58px; 
+        color:#0A3A50
+}
+
+

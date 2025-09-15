@@ -1,0 +1,67 @@
+ .employee-form-container { 
+  }
+  
+  .form-row-company {
+    display: flex;
+    /* align-items: center;
+    justify-items: center; */
+    gap: 20px; 
+    color: #0A3A50;
+    font-size: 13px;
+    font-weight: 400;
+    margin-bottom: 16px;
+  }
+  
+  .form-group-company {
+    flex:0.4; 
+    display: flex;
+    align-items: center; 
+    gap: 7%;
+    flex-direction: row; 
+  }
+  .form-group-company_2{
+    flex:1;
+    display: flex;
+    align-items: center;
+    gap: 3%;
+    flex-direction: row; 
+  }
+  
+  .label {
+    font-weight: 500;
+    font-size: 14px; 
+  }
+  
+  .form-group-company label {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+  }
+  
+  input[type="radio"],
+  input[type="checkbox"] {
+    accent-color: #0A3A50;
+    margin-right: 15px;
+  }
+  
+  .checkbox-label {
+    display: flex;
+    align-items: center;
+
+    margin-left:100px;
+    gap:10px
+  }
+  
+  .terms-conditions-group {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+  }
+  
+  .text-input {
+    flex:1;
+    border: 1px solid #bdc3c7;
+    border-radius: 4px; 
+    height: 30px;
+  }

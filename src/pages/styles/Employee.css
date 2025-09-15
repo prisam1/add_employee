@@ -1,0 +1,74 @@
+.bottom-sheet-form-container {
+   padding-left: 80px;
+   padding-right: 80px;
+   padding-top: 26px;
+   padding-bottom: 0px;
+}
+
+.header-title{
+  gap:0px;
+  margin:0
+}
+
+.title{
+  color:#0A3A50;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0px; 
+}
+
+.subtitle{
+  color:#000000;
+  font-size: 18px;
+  font-weight: 200;
+  font-style: italic;
+  margin-top: 2px;
+  margin-bottom:20px
+}
+
+.actions-container{
+  display: flex;
+  justify-content:space-between; 
+  align-items: center; 
+  padding-left: 18px;
+  padding-right: 18px;
+  margin: 0px;
+}
+ 
+.actions {
+  display: flex; 
+  align-items: center;
+  gap:8
+}
+.skipButton{
+  border: none;
+  /* cursor: pointer; */
+  border-radius: 6px;
+  background: #FFFFFF;
+  color:#BCBCBC; 
+  height:30px
+} 
+
+.backButton{ 
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  background: #FFFFFF;
+  color:#0A3A50;
+  width:94px;
+  height:30px
+}
+
+.nextButton{
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  background: #F75B04;
+  color:#FFFFFF;
+  width:94px;
+  height:30px
+}
+
+
+ 

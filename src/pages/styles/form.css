@@ -1,0 +1,254 @@
+.form {
+    /* margin-top: 42px;  */
+  }
+
+.form-row-emp-container2{
+  flex:0.83;
+  display: flex;
+  align-items: center;  
+  gap: 70px; 
+  color: #0A3A50;
+  font-size: 13px;
+  font-weight: 400; 
+}
+.full-name {
+  /* flex:1;
+  display: flex;
+  width: 80%; */
+}
+
+.steps-text{
+  color:#797979;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.age{ 
+  display: flex;
+  flex-direction: row; 
+  align-items: center;
+  gap:22px;
+  margin:0px;
+}
+
+.form-row-emp2{
+  flex:0.54;
+  display: flex;
+  align-items: center; 
+  gap: 16px; 
+  color: #0A3A50;
+  font-size: 13px;
+  font-weight: 400; 
+}
+
+.form-row-emp-container{
+  flex:1;
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;
+  gap: 16px; 
+  color: #0A3A50;
+  font-size: 13px;
+  font-weight: 400;
+  margin-bottom: 24px;
+}
+
+.form-row-emp{
+    flex:0.83;
+    display: flex;
+    align-items: center; 
+    gap: 16px; 
+    color: #0A3A50;
+    font-size: 13px;
+    font-weight: 400; 
+}
+  .form-row {
+    flex:1;
+    display: flex;
+    align-items: center;   
+    color: #0A3A50;
+    font-size: 13px;
+    font-weight: 400;
+    /* margin-bottom: 24px; */
+  }
+
+.address_container{
+  display:flex;
+  flex-direction: row;
+  align-items: center; 
+  margin-bottom: 7px;
+  gap:7px;
+}  
+
+.right_arrow_icon{
+ height: 12px;
+ width: 16px; 
+}
+
+  .form-row-age-container {
+    flex:1;
+    display: flex;
+    align-items: center; 
+    gap: 26px; 
+    color: #0A3A50;
+    font-size: 13px;
+    font-weight: 400; 
+  }
+
+  .form-row-age-container input{
+    padding-left: 16px;
+    padding-right: 2px;
+  }
+
+  .form-row2 {
+    flex:0.5;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    gap: 40px;
+    margin-bottom: 10px;
+    color: #0A3A50;
+    font-size: 13px;
+    font-weight: 400;
+    /* width: 68%; */
+  }
+
+  .employeeID {
+    display: flex;
+    align-items: center; 
+    gap:6px
+  }
+
+  .form-row input {
+    flex: 1; 
+    border: 1px solid #0A3A50;
+    border-radius: 5px;
+    height: 30px;
+  }
+
+  .form-row2 input {
+    flex: 0.32; 
+    border: 1px solid #0A3A50;
+    border-radius: 5px;
+    height: 30px;
+  }
+
+  .radio-container-gender {
+    display: flex;
+    align-items: center;
+    gap:0px
+
+}
+  
+  .radio-group {
+    flex:0.34;
+    display: flex;
+    gap: 25px;
+    align-items: center; 
+    color: #0A3A50;
+    
+  }
+ 
+  /* 2 */
+  .form-container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 1100px;
+    margin: 0 auto; 
+  }
+  
+  .row {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 25px;
+    margin-top: 25px;
+  }
+  
+  .form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;  
+  }
+
+  .form-group label { 
+    font-size: 13px;
+    color: #0A3A50;
+    font-weight: 400; 
+  }
+  .form-row-emp2 label {
+    font-size: 13px;
+    color: #0A3A50;
+    font-weight: 400; 
+  }
+  
+  
+  .input-group { 
+    flex: 1;
+    display: flex;
+    flex-direction: row;  
+    justify-content:space-between;
+    align-items:center;
+    gap:38px;
+  }
+
+  .input-group-add { 
+    flex: 1;
+    display: flex;
+    flex-direction: row;  
+    justify-content:space-between;
+    align-items:center;
+    gap:38px; 
+  }
+
+  .input-group-add label { 
+    font-size: 13px;
+    color: #0A3A50;
+    font-weight: 400; 
+    margin-top: 22px;
+  }
+
+  .input-group-add input { 
+    border: 1px solid #0A3A50;
+    border-radius: 5px; 
+    height:30px;
+    margin-top: 22px;
+  }
+  
+  .input-group label { 
+    font-size: 13px;
+    color: #0A3A50;
+    font-weight: 400; 
+  }
+  
+  .input-group input { 
+    border: 1px solid #0A3A50;
+    border-radius: 5px; 
+    height:30px;
+  }
+  
+  .section-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #F24822; 
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+  
+  .checkbox-container { 
+   display: flex;
+    align-items:center; 
+    margin-bottom: 10px;
+    font-size: 12px;
+    margin-top: 0px;
+  }
+
+  .checkbox-container input[type="checkbox"] {
+    width: 16px;
+    height: 16px; 
+    border: 2px solid #0A3A50;  
+    border-radius: 3px;        
+    cursor: pointer;
+    position: relative;
+  }
+ 
